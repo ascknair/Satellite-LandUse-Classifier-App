@@ -61,8 +61,4 @@ EuroSAT RGB Dataset
 
 **Akhil Nair**
 
-MSc Software Engineering
-
-University of Europe for Applied Sciences
-
 Pattern Recognition Project
